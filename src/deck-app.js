@@ -104,7 +104,7 @@
     return '<article class="card secard"><div class="eyebrow"><span class="chip kind">Peer support 82</span><span class="chip">CVS I &#183; ECG</span><span class="chip">AC75&#8211;81 + TBL RATs</span></div>' +
       '<h2>CVS I Basic ECG &amp; ECG Lab</h2>' +
       '<div class="coverline"><div class="counts"><div><b>' + nc + '</b><span>concepts</span></div><div><b>' + tot + '</b><span>questions</span></div></div>' +
-      '<a class="qrlink" href="https://punnawit9285.github.io/cvs-ecg-peer-tutoring/"><span class="qrcap">Scan to open the interactive deck</span><img src="img/qr-site.svg" width="112" height="112" alt="QR code for punnawit9285.github.io/cvs-ecg-peer-tutoring"><span>punnawit9285.github.io/cvs-ecg-peer-tutoring</span></a></div>' +
+      '<a class="qrlink" href="https://kaopunnawit.github.io/cvs-ecg-peer-tutoring/"><span class="qrcap">Scan to open the interactive deck</span><img src="img/qr-site.svg" width="112" height="112" alt="QR code for kaopunnawit.github.io/cvs-ecg-peer-tutoring"><span>kaopunnawit.github.io/cvs-ecg-peer-tutoring</span></a></div>' +
       '<div class="stations">' + st + '</div>' +
       '<p class="legend"><span class="chip core">core</span> done in the video</p></article>';
   }
